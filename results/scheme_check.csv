@@ -1,0 +1,67 @@
+fund_name,scheme_code,api_scheme_name,windows_published,windows_compared,median_gap_pp,status
+Aditya Birla Sun Life Large & Mid Cap Fund - Direct Plan - Growth,119436,Aditya Birla Sun Life Large & Mid Cap Fund - Direct Plan - GROWTH,127,127,0.0,match
+Aditya Birla Sun Life Large & Mid Cap Fund - Regular Growth,100033,Aditya Birla Sun Life Large & Mid Cap Fund - Regular Plan - GROWTH,127,127,0.0,match
+Axis Large & Mid Cap Fund - Direct Plan - Growth,145110,Axis Large & Mid Cap Fund - Direct Plan - Growth Option,70,70,0.0,match
+Axis Large & Mid Cap Fund - Regular Plan - Growth,145112,Axis Large & Mid Cap Fund - Regular Plan - Growth Option,70,70,0.0,match
+Bandhan Large Cap Fund - Direct Plan - Growth,118419,Bandhan Large & Mid Cap Fund - Direct Plan - Growth,127,127,0.0,match
+Bandhan Large Cap Fund - Regular Plan - Growth,108596,Bandhan Large & Mid Cap Fund - Regular Plan - Growth,127,127,0.0,match
+Bank of India Large & Mid Cap Equity Fund - Direct Plan - Growth,119350,BANK OF INDIA LARGE & MID CAP FUND - Direct Plan - Growth,127,127,0.0,match
+Bank of India Large & Mid Cap Equity Fund - Regular Plan - Growth,110603,BANK OF INDIA LARGE & MID CAP FUND - Regular Plan - Growth,127,127,0.0,match
+DSP Large & Mid Cap Fund - Direct Plan - Growth,119218,DSP Large & Mid Cap Fund - Direct Plan - Growth,127,127,0.0,match
+Edelweiss Large & Mid Cap Fund - Direct Plan - Growth,140175,Edelweiss Large & Mid Cap Fund - Direct Plan - Growth,93,93,0.0,match
+Edelweiss Large & Mid Cap Fund - Regular Plan - Growth,140172,Edelweiss Large & Mid Cap Fund - Regular Plan - Growth,93,93,0.0,match
+Franklin India Large & Mid Cap Fund - Direct Plan - Growth,118510,Franklin India Large & Mid Cap Fund - Direct Plan - Growth,127,127,0.0,match
+Franklin India Large & Mid Cap Fund - Regular Plan - Growth,102883,Franklin India Large & Mid Cap Fund - Regular Plan - Growth,127,127,0.0,match
+HSBC Large Cap Fund - Direct Plan - Growth,146772,HSBC Large & Mid Cap Fund - Direct Plan - Growth,64,64,0.0,match
+HSBC Large Cap Fund - Regular Plan - Growth,146771,HSBC Large & Mid Cap Fund - Regular Plan - Growth,64,64,0.0,match
+ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,120596,ICICI Prudential Large & Mid Cap Fund - Direct Plan - Growth,127,127,0.0,match
+ICICI Prudential Large & Mid Cap Fund - Regular Plan - Growth,100349,ICICI Prudential Large & Mid Cap Fund - Regular Plan - Growth,127,127,0.0,match
+Invesco India Large & Mid Cap Fund - Direct Plan - Growth,120357,Invesco India Large & Mid Cap Fund - Direct Plan - Growth,127,127,0.0,match
+Invesco India Large & Mid Cap Fund - Regular Plan - Growth,106144,Invesco India Large & Mid Cap Fund - Regular Plan - Growth,127,127,0.0,match
+LIC MF Large Cap Fund - Direct Plan - Growth,133710,LIC MF Large & Mid Cap Fund - Direct Plan - Growth,114,114,0.0,match
+LIC MF Large Cap Fund - Regular Plan - Growth,133711,LIC MF Large & Mid Cap Fund - Regular Plan - Growth,114,114,0.0,match
+Mahindra Manulife Large Cap Fund - Direct Plan - Growth,147840,Mahindra Manulife Large & Mid Cap Fund - Direct Plan - Growth,55,55,0.0,match
+Mahindra Manulife Large Cap Fund - Regular Plan - Growth,147843,Mahindra Manulife Large & Mid Cap Fund - Regular Plan - Growth,55,55,0.0,match
+Mirae Asset Large Cap Fund - Direct Plan - Growth,120465,Axis Large Cap Fund - Direct Plan - Growth Option,127,127,0.0,match
+Nippon India Large & Mid Cap Fund - Direct Plan - Growth,118678,Nippon India Vision Large & Mid Cap Fund - Direct Plan - Growth Option,127,127,0.0,match
+Nippon India Large Cap Fund - Regular Plan - Growth,106235,Nippon India Large Cap Fund - Regular Plan - Growth Option,127,127,0.0,match
+Quant Large & Mid Cap Fund - Direct Plan - Growth,120826,Quant Large & Mid Cap Fund - Direct Plan - Growth Option,127,127,0.0,match
+Quant Large & Mid Cap Fund - Regular Plan - Growth,104513,Quant Large & Mid Cap Fund - Regular Plan - Growth Option,127,127,0.0,match
+Tata Large Cap Fund - Direct Plan - Growth,119202,Tata Large & Mid Cap Fund - Direct Plan - Growth Option,127,127,0.0,match
+Tata Large Cap Fund - Regular Plan - Growth,101824,Tata Large & Mid Cap Fund - Regular Plan - Growth Option,127,127,0.0,match
+UTI Large & Mid Cap Fund - Regular Plan - Growth,100664,UTI Large & Mid Cap Fund - Regular Plan - Growth,127,127,0.0,match
+Aditya Birla Sun Life Frontline Equity Fund - Direct Plan - Growth,119528,Aditya Birla Sun Life Large Cap Fund - Direct Plan - GROWTH,127,127,13.775,mismatch
+Aditya Birla Sun Life Frontline Equity Fund - Regular Plan - Growth,103174,Aditya Birla Sun Life Large Cap Fund - Regular Plan - GROWTH,127,127,12.956,mismatch
+Axis Bluechip Fund - Direct Plan - Growth,120465,Axis Large Cap Fund - Direct Plan - Growth Option,127,127,15.237,mismatch
+Axis Bluechip Fund - Regular Plan - Growth,112277,Axis Large Cap Fund - Regular Plan - Growth Option,127,127,14.958,mismatch
+Bank of India Bluechip Fund - Direct Plan - Growth,148980,BANK OF INDIA LARGE CAP FUND - Direct Plan - Growth,127,37,3.06,mismatch
+Canara Robeco Bluechip Equity Fund - Direct Plan - Growth,118269,Canara Robeco Large Cap Fund - Direct Plan - GROWTH OPTION,127,127,9.55,mismatch
+DSP Equity Fund - Direct Plan - Growth,119076,DSP Flexi Cap Fund - Direct Plan - Growth,127,127,17.103,mismatch
+DSP Top 100 Equity Fund - Regular Plan - Growth,101635,DSP Large Cap Fund - Regular Plan - Growth,84,84,6.397,mismatch
+Edelweiss Large Cap Fund - Direct Plan - Growth,118617,Edelweiss Large Cap Fund - Direct Plan - Growth,6,6,26.622,mismatch
+Edelweiss Large Cap Fund - Regular Plan - Growth,111940,Edelweiss Large Cap Fund - Regular Plan - Growth,74,74,13.551,mismatch
+Franklin India Bluechip Fund - Direct Plan - Growth,118531,Franklin India Large Cap Fund - Direct Plan - Growth,96,96,9.5,mismatch
+HDFC Top 100 Fund - Direct Plan - Growth,119018,HDFC Large Cap Fund - Direct Plan - Growth Option,127,127,8.57,mismatch
+ICICI Prudential Bluechip Fund - Direct Plan - Growth,120586,ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth,60,60,17.558,mismatch
+Invesco India Largecap Fund - Direct Plan - Growth,120392,Invesco India Large Cap Fund - Direct Plan - Growth,127,127,3.22,mismatch
+Invesco India Largecap Fund - Regular Plan - Growth,112098,Invesco India Large Cap Fund - Regular Plan - Growth,127,127,3.336,mismatch
+JM Large Cap Fund - Direct Plan - Growth,120490,JM Large Cap Fund - Direct Plan - Growth Option,84,84,3.168,mismatch
+JM Large Cap Fund - Regular Plan - Growth,100219,JM Large Cap Fund - Regular Plan - Growth Option,127,127,11.469,mismatch
+Kotak Bluechip Fund - Direct Plan - Growth,120152,Kotak Large Cap Fund - Direct Plan - Growth,127,127,6.499,mismatch
+Mirae Asset Large Cap Fund - Regular Plan - Growth,107578,Mirae Asset Large Cap Fund - Regular Plan - Growth,127,127,7.94,mismatch
+Motilal Oswal Large Cap Fund - Regular Plan - Growth,152352,Motilal Oswal Large Cap Fund,10,0,,mismatch
+Navi Large Cap Equity Fund - Direct Plan - Growth,119148,Navi Large Cap Equity Fund-Direct Plan-Growth Option,22,20,52.479,mismatch
+Navi Large Cap Equity Fund - Regular Plan - Growth,115790,Navi Large Cap Equity Fund - Growth Option,22,20,49.463,mismatch
+PGIM India Large Cap Fund - Direct Plan - Growth,138312,PGIM India Large Cap Fund - Direct Plan - Direct Growth,78,52,12.155,mismatch
+PGIM India Large Cap Fund - Regular Plan - Growth,138308,PGIM India Large Cap Fund - Regular Plan - Regular Growth,6,0,,mismatch
+Quant Focused Fund - Direct Plan - Growth,120834,Quant Focused Fund - Direct Plan - Growth Option,127,127,5.214,mismatch
+Quantum Long Term Equity Value Fund - Direct Plan - Growth,103490,Quantum Value Fund - Direct Plan - Growth Option,127,127,11.483,mismatch
+Quantum Long Term Equity Value Fund - Regular Plan - Growth,141068,Quantum Value Fund - Regular Plan - Growth Option,127,88,9.507,mismatch
+SBI BlueChip Fund - Direct Plan - Growth,119598,SBI Large Cap Fund - Direct Plan - Growth,127,127,9.838,mismatch
+Sundaram Large Cap Fund - Direct Plan - Growth,148507,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH,127,46,9.183,mismatch
+Taurus Large Cap Equity Fund - Regular Plan - Growth,101209,Taurus Large Cap Fund - Regular Plan - Growth,127,127,4.915,mismatch
+UTI Large & Mid Cap Fund - Direct Plan - Growth,120665,UTI Large & Mid Cap Fund - Direct Plan - Growth,127,127,7.452,mismatch
+UTI Mastershare Unit Scheme - Direct Plan - Growth,120656,UTI - Large Cap Fund - Direct Plan - Growth,127,127,2.159,mismatch
+UTI Mastershare Unit Scheme - Regular Plan - Growth,100651,UTI - Large Cap Fund - Regular Plan - Growth,127,127,4.429,mismatch
+Shriram Large Cap Fund - Direct Plan - Growth,,,2,0,,no such scheme found
+Shriram Large Cap Fund - Regular Plan - Growth,,,26,0,,no such scheme found
